@@ -1,0 +1,292 @@
+# Publications: single source of truth for the site.
+# Sources: Google Scholar profile (user Zk6cj20AAAAJ), INSEAD faculty profile, Crossref
+# publisher records for DOIs, author order and pages. Captured 2026-11-30.
+#
+# Fields
+#   id           stable key used by research.md and publications.bib
+#   type         journal | magazine | proceedings | working-paper | manuscript | thesis | software
+#   authors      "Family, Initials" in published order
+#   venue, volume, issue, pages, doi, url
+#   scholar_id   Google Scholar citation id; link:
+#                https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Zk6cj20AAAAJ&citation_for_view=<scholar_id>
+#   citations    Google Scholar count at citations_as_of
+#   on_insead    listed on the INSEAD faculty profile
+#   featured     shown first / on the home page (TODO choose)
+#   note         anything a reader or editor should know
+#
+# citations as of 2026-11-30 (Google Scholar total: 6,397)
+
+- id: lobo-yao-2026
+  type: journal
+  year: 2026
+  authors: ["Lobo, M. S.", "Yao, D."]
+  title: "Fat Tails in Human Judgment: Empirical Evidence and Implications for the Aggregation of Estimates and Forecasts"
+  venue: Management Science
+  volume: 72
+  issue: 3
+  pages: 2364–2379
+  doi: 10.1287/mnsc.2022.04006
+  scholar_id: Zk6cj20AAAAJ:isC4tDSrTZIC
+  citations: 2
+  on_insead: true
+  featured: false
+  note: Earlier version circulated as INSEAD working paper (2010), see lobo-yao-2010.
+
+- id: casciaro-etal-2022
+  type: journal
+  year: 2022
+  authors: ["Casciaro, T.", "Lobo, M. S.", "Wilhelm, H.", "Wittland, M."]
+  title: "The Way We Make Each Other Feel: Relational Affect and Joint Task Performance"
+  venue: Academy of Management Discoveries
+  volume: 8
+  issue: 1
+  pages: 15–35
+  doi: 10.5465/amd.2018.0095
+  scholar_id: Zk6cj20AAAAJ:j3f4tGmQtD8C
+  citations: 16
+  on_insead: true
+  featured: false
+
+- id: casciaro-lobo-2015
+  type: journal
+  year: 2015
+  authors: ["Casciaro, T.", "Lobo, M. S."]
+  title: "Affective Primacy in Intraorganizational Task Networks"
+  venue: Organization Science
+  volume: 26
+  issue: 2
+  pages: 373–389
+  doi: 10.1287/orsc.2014.0939
+  scholar_id: Zk6cj20AAAAJ:dhFuZR0502QC
+  citations: 129
+  on_insead: true
+  featured: false
+
+- id: lobo-2011-jags
+  type: software
+  year: 2011
+  authors: ["Lobo, M. S."]
+  title: "A Short JAGS Tutorial with an Interpersonal Perception/Social Network Example"
+  venue: ""
+  scholar_id: Zk6cj20AAAAJ:MXK_kJrjxJIC
+  citations: 0
+  on_insead: false
+  note: Tutorial; no venue on Scholar. TODO add link or file if it is to be listed.
+
+- id: lobo-yao-2010
+  type: working-paper
+  year: 2010
+  authors: ["Lobo, M. S.", "Yao, D."]
+  title: "Human Judgement Is Heavy Tailed: Empirical Evidence and Implications for the Aggregation of Estimates and Forecasts"
+  venue: INSEAD Working Paper
+  scholar_id: Zk6cj20AAAAJ:3fE2CSJIrl8C
+  citations: 19
+  on_insead: false
+  note: Earlier version of lobo-yao-2026. TODO decide whether to list separately.
+
+- id: brown-carlin-lobo-2010
+  type: journal
+  year: 2010
+  authors: ["Brown, D. B.", "Carlin, B. I.", "Lobo, M. S."]
+  title: "Optimal Portfolio Liquidation with Distress Risk"
+  venue: Management Science
+  volume: 56
+  issue: 11
+  pages: 1997–2014
+  doi: 10.1287/mnsc.1100.1235
+  scholar_id: Zk6cj20AAAAJ:qxL8FJ1GzNcC
+  citations: 121
+  on_insead: true
+  featured: false
+
+- id: brown-carlin-lobo-2009
+  type: working-paper
+  year: 2009
+  authors: ["Brown, D. B.", "Carlin, B. I.", "Lobo, M. S."]
+  title: "Optimal Portfolio Liquidation under Liquidity Constraints: The Scholes Problem"
+  venue: ""   # TODO Scholar venue field is corrupted
+  scholar_id: Zk6cj20AAAAJ:k_IJM867U9cC
+  citations: 0
+  on_insead: false
+  note: Possibly an earlier version of brown-carlin-lobo-2010. TODO confirm.
+
+- id: devericourt-lobo-2009
+  type: journal
+  year: 2009
+  authors: ["de Véricourt, F.", "Lobo, M. S."]
+  title: "Resource and Revenue Management in Nonprofit Operations"
+  venue: Operations Research
+  volume: 57
+  issue: 5
+  pages: 1114–1128
+  doi: 10.1287/opre.1080.0682
+  scholar_id: Zk6cj20AAAAJ:WF5omc3nYNoC
+  citations: 122
+  on_insead: true
+  featured: false
+
+- id: casciaro-lobo-2008
+  type: journal
+  year: 2008
+  authors: ["Casciaro, T.", "Lobo, M. S."]
+  title: "When Competence Is Irrelevant: The Role of Interpersonal Affect in Task-Related Ties"
+  venue: Administrative Science Quarterly
+  volume: 53
+  issue: 4
+  pages: 655–684
+  doi: 10.2189/asqu.53.4.655
+  scholar_id: Zk6cj20AAAAJ:UeHWp8X0CEIC
+  citations: 678
+  on_insead: true
+  featured: false
+
+- id: carlin-lobo-viswanathan-2007
+  type: journal
+  year: 2007
+  authors: ["Carlin, B. I.", "Lobo, M. S.", "Viswanathan, S."]
+  title: "Episodic Liquidity Crises: Cooperative and Predatory Trading"
+  venue: Journal of Finance
+  volume: 62
+  issue: 5
+  pages: 2235–2274
+  doi: 10.1111/j.1540-6261.2007.01274.x
+  scholar_id: Zk6cj20AAAAJ:2osOgNQ5qMEC
+  citations: 394
+  on_insead: true
+  featured: false
+
+- id: lobo-2007-quotes
+  type: manuscript
+  year: 2007
+  authors: ["Lobo, M. S."]
+  title: "Optimal Timing of Price-Quote Revisions"
+  venue: ""
+  scholar_id: Zk6cj20AAAAJ:ULOm3_A8WrAC
+  citations: 0
+  on_insead: false
+  note: No venue on Scholar. TODO status.
+
+- id: lobo-fazel-boyd-2007
+  type: journal
+  year: 2007
+  authors: ["Lobo, M. S.", "Fazel, M.", "Boyd, S."]
+  title: "Portfolio Optimization with Linear and Fixed Transaction Costs"
+  venue: Annals of Operations Research
+  volume: 152
+  issue: 1
+  pages: 341–365
+  doi: 10.1007/s10479-006-0145-1
+  scholar_id: Zk6cj20AAAAJ:9yKSN-GCB0IC
+  citations: 537
+  on_insead: true
+  featured: false
+
+- id: casciaro-lobo-2005
+  type: magazine
+  year: 2005
+  authors: ["Casciaro, T.", "Lobo, M. S."]
+  title: "Competent Jerks, Lovable Fools, and the Formation of Social Networks"
+  venue: Harvard Business Review
+  volume: 83
+  issue: 6
+  pages: 92–99
+  url: ""   # TODO HBR article link
+  scholar_id: Zk6cj20AAAAJ:_kc_bZDykSQC
+  citations: 477
+  on_insead: true
+  featured: false
+
+- id: lobo-boyd-2003
+  type: proceedings
+  year: 2003
+  authors: ["Lobo, M. S.", "Boyd, S."]
+  title: "Pricing and Learning with Uncertain Demand"
+  venue: INFORMS Revenue Management Conference
+  pages: 63–64
+  scholar_id: Zk6cj20AAAAJ:qjMakFHDy7sC
+  citations: 112
+  on_insead: false
+
+- id: lobo-boyd-2000
+  type: manuscript
+  year: 2000
+  authors: ["Lobo, M. S.", "Boyd, S."]
+  title: "The Worst-Case Risk of a Portfolio"
+  venue: Unpublished manuscript
+  scholar_id: Zk6cj20AAAAJ:IjCSPb-OGe4C
+  citations: 127
+  on_insead: false
+  note: Scholar refers to a copy formerly hosted at faculty.fuqua.duke.edu. TODO host a PDF.
+
+- id: lobo-2000-thesis
+  type: thesis
+  year: 2000
+  authors: ["Lobo, M. S."]
+  title: "Robust and Convex Optimization with Applications in Finance"
+  venue: PhD dissertation, Stanford University
+  scholar_id: Zk6cj20AAAAJ:YsMSGLbcyi4C
+  citations: 61
+  on_insead: false
+
+- id: lobo-boyd-1999
+  type: proceedings
+  year: 1999
+  authors: ["Lobo, M. S.", "Boyd, S."]
+  title: "Policies for Simultaneous Estimation and Optimization"
+  venue: Proceedings of the 1999 American Control Conference
+  volume: 2
+  pages: 958–964
+  doi: 10.1109/ACC.1999.783182
+  scholar_id: Zk6cj20AAAAJ:_FxGoFyzp5QC
+  citations: 24
+  on_insead: true
+  note: INSEAD lists this as a journal article with no venue.
+
+- id: lobo-etal-1998
+  type: journal
+  year: 1998
+  authors: ["Lobo, M. S.", "Vandenberghe, L.", "Boyd, S.", "Lebret, H."]
+  title: "Applications of Second-Order Cone Programming"
+  venue: Linear Algebra and its Applications
+  volume: 284
+  issue: 1–3
+  pages: 193–228
+  doi: 10.1016/S0024-3795(98)10032-0
+  scholar_id: Zk6cj20AAAAJ:d1gkVwhDpl0C
+  citations: 3513
+  on_insead: true
+  featured: false
+
+- id: hansson-etal-1997
+  type: proceedings
+  year: 1997   # TODO Scholar gives 1997; the 37th IEEE CDC was held in December 1998
+  authors: ["Hansson, A.", "Boyd, S.", "Vandenberghe, L.", "Lobo, M. S."]
+  title: "Optimal Linear Static Control with Moment and Yield Objectives"
+  venue: Proceedings of the 37th IEEE Conference on Decision and Control
+  scholar_id: Zk6cj20AAAAJ:roLk4NBRz8UC
+  citations: 4
+  on_insead: false
+
+- id: lobo-vandenberghe-boyd-1997
+  type: software
+  year: 1997
+  authors: ["Lobo, M. S.", "Vandenberghe, L.", "Boyd, S."]
+  title: "SOCP: Software for Second-Order Cone Programming"
+  venue: Information Systems Laboratory, Stanford University
+  scholar_id: Zk6cj20AAAAJ:Tyk-4Ss8FVUC
+  citations: 39
+  on_insead: false
+
+- id: lobo-lobo-1991
+  type: journal
+  year: 1991
+  authors: ["Lobo, L. S.", "Lobo, M. S."]
+  title: "Robust and Efficient Nonlinear Regression of Kinetic Systems Using a Direct Search Method"
+  venue: Computers & Chemical Engineering
+  volume: 15
+  issue: 2
+  pages: 141–144
+  doi: 10.1016/0098-1354(91)87013-Y
+  scholar_id: Zk6cj20AAAAJ:4TOpqqG69KYC
+  citations: 22
+  on_insead: false

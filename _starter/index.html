@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miguel Lobo</title>
+  <meta name="description" content="Personal website of Miguel Lobo.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Miguel Lobo</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Miguel Lobo</h1>
+      <p class="lead">A one-line description of what you do and what you care about.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Write a short paragraph about yourself: your background, what you work on, and what you're interested in.</p>
+      <p>A second paragraph can cover hobbies or what you're looking for.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of this project and what you did.</p>
+          <a href="#">View project →</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>A short description of this project and what you did.</p>
+          <a href="#">View project →</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>A short description of this project and what you did.</p>
+          <a href="#">View project →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is by email.</p>
+      <p><a href="mailto:you@example.com">you@example.com</a></p>
+      <p class="links">
+        <a href="#">LinkedIn</a> · <a href="#">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Miguel Lobo</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+{% assign pr = site.data.profile %}
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != '/' %}{{ page.title }} | {% endif %}{{ pr.name }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ pr.name }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/research/' | relative_url }}"{% if page.url == '/research/' %} aria-current="page"{% endif %}>Research</a>
+      <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+      <a href="{{ '/teaching/' | relative_url }}"{% if page.url == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
+    </nav>
+  </header>
+
+  <main id="content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <a href="mailto:{{ pr.email }}">{{ pr.email }}</a>
+    <a href="{{ pr.links.insead }}">INSEAD profile</a>
+    <a href="{{ pr.links.google_scholar }}">Google Scholar</a>
+  </footer>
+</body>
+</html>

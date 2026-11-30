@@ -1,0 +1,91 @@
+# Profile facts. Sources: INSEAD faculty profile and Google Scholar, captured 2026-11-30
+# (see sources/). Items marked TODO need confirmation or input.
+
+name: Miguel Sousa Lobo
+title: Associate Professor of Decision Sciences
+affiliation: INSEAD
+campus: Singapore
+email: miguel.lobo@insead.edu
+photo: /assets/img/miguel-sousa-lobo.jpg          # TODO add file
+
+links:
+  insead: https://www.insead.edu/faculty/miguel-sousa-lobo
+  google_scholar: https://scholar.google.com/citations?user=Zk6cj20AAAAJ
+  insead_knowledge: https://knowledge.insead.edu/author/miguel-sousa-lobo
+  insead_cv: https://sites.insead.edu/facultyresearch/faculty/cv.cfm?cid=4906
+  orcid: ""      # TODO
+  ssrn: ""       # TODO
+  linkedin: ""   # TODO
+
+education:
+  - degrees: [MS, MA, PhD]
+    institution: Stanford University
+    country: USA
+    thesis: Robust and Convex Optimization with Applications in Finance
+    thesis_year: 2000
+    years: ""    # TODO
+  - degrees: [Undergraduate degree]   # TODO field and year
+    institution: Instituto Superior Técnico
+    country: Portugal
+    years: ""    # TODO
+
+# Listed most recent first. Order of Duke and Columbia not stated in sources.
+positions:
+  - role: Associate Professor of Decision Sciences
+    organization: INSEAD
+    years: ""    # TODO start year
+  - role: Chair, Decision Sciences area (former)
+    organization: INSEAD
+    years: ""    # TODO
+  - role: Director, INSEAD Middle East Campus
+    organization: INSEAD
+    location: Abu Dhabi
+    years: 2013–2019
+    note: Led the establishment of the new campus at ADGM, Abu Dhabi's financial center.
+  - role: Visiting Professor
+    organization: Graduate School of Business, Columbia University
+    years: ""    # TODO
+  - role: ""     # TODO title
+    organization: Fuqua School of Business, Duke University
+    years: ""    # TODO
+  - role: Two years with startup companies
+    organization: Silicon Valley
+    years: ""    # TODO
+
+research_areas:
+  - Sequential decision making, with applications to revenue management, price optimization, financial engineering and market microstructure
+  - Models for social network analysis
+
+teaching_areas:
+  - Uncertainty, Data and Judgement
+  - Models for Strategic Planning
+
+scholar_metrics:
+  as_of: 2026-11-30
+  citations:  { all: 6397, since_2021: 1850 }
+  h_index:    { all: 16,   since_2021: 11 }
+  i10_index:  { all: 16,   since_2021: 12 }
+
+bio_short: >-
+  Miguel Sousa Lobo is Associate Professor of Decision Sciences at INSEAD in
+  Singapore. He studies human judgment and the aggregation of forecasts,
+  interpersonal affect in organizational networks, and sequential decision
+  making. He holds a PhD from Stanford University.
+
+bio_long: |-
+  Miguel Sousa Lobo is Associate Professor of Decision Sciences at INSEAD, based
+  in Singapore. His research covers human judgment and the aggregation of
+  estimates and forecasts, the role of interpersonal affect in task-related
+  networks within organizations, and sequential decision making, with
+  applications ranging from revenue management and pricing to market
+  microstructure and trade execution. His work has appeared in *Management
+  Science*, *Operations Research*, the *Journal of Finance*, *Administrative
+  Science Quarterly*, *Organization Science* and *Harvard Business Review*.
+
+  He holds MS, MA and PhD degrees from Stanford University and an undergraduate
+  degree from Instituto Superior Técnico, Portugal. Before joining INSEAD he
+  worked for two years with startup companies in Silicon Valley, held an
+  academic appointment at Duke University's Fuqua School of Business, and was a
+  visiting professor at Columbia University's Graduate School of Business. From
+  2013 to 2019 he was Director of the INSEAD Middle East Campus, where he led
+  the establishment of the new campus at ADGM, Abu Dhabi's financial center.

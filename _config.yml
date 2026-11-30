@@ -1,0 +1,20 @@
+title: Miguel Sousa Lobo
+description: Associate Professor of Decision Sciences, INSEAD
+url: https://miguel-lobo.github.io
+baseurl: ""
+markdown: kramdown
+lang: en
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - CLAUDE.md
+  - sources/
+  - _starter/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
